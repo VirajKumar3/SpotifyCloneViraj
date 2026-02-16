@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spotify - Web Player: Music for everyone</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="utility.css">
+    <link rel="shortcut icon" href="/Assets/favicon.ico" type="image/x-icon">
+</head>
+<body>
+    <header>
+        <nav class="bg-black h-1 flex justify-between items-center">
+            <div class="leftPanel flex justify-center items-center gap-1">
+                <img class="invert logo clickable" src="/Assets/logo.svg" alt="logo" onclick="handleLogoClick()">
+                <div class="homeCircle flex justify-center items-center">
+                    <img class="invert clickable" src="/Assets/home.svg" alt="logo" onclick="handleHomeClick()">
+                </div>
+                <div class=" searchBox flex justify-between gap-1 items-center">
+                    <div class="flex justify-center items-center">
+                        <img class="invert" src="/Assets/search.svg" alt="search">
+                        <input class="searchInp" type="search" name="" id="" placeholder="What do you want to play?">
+                    </div>
+                    <img class="invert" src="/Assets/cart.svg" alt="cart">
+                </div>
+            </div>
+            <div class="rightPanel flex justify-between items-center gap-1">
+                <a href="#" class="nav-link">Premium</a>
+                <a href="#" class="nav-link">Support</a>
+                <a href="#" class="nav-link">Download</a>
+                <span class="divider">|</span>
+                <div class="nav-item flex justify-center items-center gap-1">
+                    <img class="invert" src="/Assets/install.svg" alt="install" style="width: 16px; height: 16px;">
+                    <a href="#" class="nav-link">Install App</a>
+                </div>
+                <a href="#" class="nav-link">Sign up</a>
+                <a href="#" class="nav-link login">Log in</a>
+            </div>
+        </nav>
+    </header>
+    <main class="flex">
+        <div class="left-block rounded-sm m-1">
+            <div class="library-header flex justify-between items-center">
+                <h2>Your Library</h2>
+                <img class="invert clickable" src="/Assets/add.svg" alt="add" style="width: 20px; height: 20px;">
+            </div>
+            <div class="library-content">
+                <div class="library-item">
+                    <img src="/Assets/album_cover.jpg" alt="playlist" class="library-img">
+                    <div class="library-info">
+                        <h4>Liked Songs</h4>
+                        <p>Playlist • 127 songs</p>
+                    </div>
+                </div>
+                <div class="library-item">
+                    <img src="/Assets/edsheeran.png" alt="playlist" class="library-img">
+                    <div class="library-info">
+                        <h4>Chill Vibes</h4>
+                        <p>Playlist • 45 songs</p>
+                    </div>
+                </div>
+                <div class="library-item">
+                    <img src="/Assets/ariana.png" alt="playlist" class="library-img">
+                    <div class="library-info">
+                        <h4>Workout Mix</h4>
+                        <p>Playlist • 68 songs</p>
+                    </div>
+                </div>
+                <div class="library-item">
+                    <img src="/Assets/asitwas.jpeg" alt="playlist" class="library-img">
+                    <div class="library-info">
+                        <h4>Road Trip</h4>
+                        <p>Playlist • 92 songs</p>
+                    </div>
+                </div>
+                <div class="library-item">
+                    <img src="/Assets/studyfocus.png" alt="playlist" class="library-img">
+                    <div class="library-info">
+                        <h4>Study Focus</h4>
+                        <p>Playlist • 34 songs</p>
+                    </div>
+                </div>
+                <div class="library-item">
+                    <img src="/Assets/levitating.png" alt="playlist" class="library-img">
+                    <div class="library-info">
+                        <h4>Party Hits</h4>
+                        <p>Playlist • 156 songs</p>
+                    </div>
+                </div>
+            </div>
+            <div class="library-footer">
+                <a href="legal.html">Legal</a>
+                <a href="privacy-center.html">Privacy Center</a>
+                <a href="privacy-policy.html">Privacy Policy</a>
+                <a href="cookies.html">Cookies</a>
+                <a href="about-ads.html">About Ads</a>
+                <a href="accessibility.html">Accessibility</a>
+                <button class="lang-btn">🌐 English</button>
+            </div>
+        </div>
+        <div class="right-block rounded-sm m-1">
+            <div class="trending-section">
+                <h2 class="trending-title">Trending songs</h2>
+                <div class="songs-container">
+                    <div class="song-banner">
+                        <div class="song-image-container">
+                            <img src="/Assets/album_cover.jpg" alt="song" class="song-image">
+                            <div class="play-overlay">
+                                <img src="/Assets/play.svg" alt="play" class="play-icon">
+                            </div>
+                        </div>
+                        <div class="song-info">
+                            <h3 class="song-title">Marvin's Room</h3>
+                            <p class="song-artist">Drake</p>
+                        </div>
+                    </div>
+                    <div class="song-banner">
+                        <div class="song-image-container">
+                            <img src="/Assets/blindinglights.png" alt="song" class="song-image">
+                            <div class="play-overlay">
+                                <img src="/Assets/play.svg" alt="play" class="play-icon">
+                            </div>
+                        </div>
+                        <div class="song-info">
+                            <h3 class="song-title">Blinding Lights</h3>
+                            <p class="song-artist">The Weeknd</p>
+                        </div>
+                    </div>
+                    <div class="song-banner">
+                        <div class="song-image-container">
+                            <img src="/Assets/levitating.png" alt="song" class="song-image">
+                            <div class="play-overlay">
+                                <img src="/Assets/play.svg" alt="play" class="play-icon">
+                            </div>
+                        </div>
+                        <div class="song-info">
+                            <h3 class="song-title">Levitating</h3>
+                            <p class="song-artist">Dua Lipa</p>
+                        </div>
+                    </div>
+                    <div class="song-banner">
+                        <div class="song-image-container">
+                            <img src="/Assets/asitwas.jpeg" alt="song" class="song-image">
+                            <div class="play-overlay">
+                                <img src="/Assets/play.svg" alt="play" class="play-icon">
+                            </div>
+                        </div>
+                        <div class="song-info">
+                            <h3 class="song-title">As It Was</h3>
+                            <p class="song-artist">Harry Styles</p>
+                        </div>
+                    </div>
+                    <div class="song-banner">
+                        <div class="song-image-container">
+                            <img src="/Assets/e85.png" alt="song" class="song-image">
+                            <div class="play-overlay">
+                                <img src="/Assets/play.svg" alt="play" class="play-icon">
+                            </div>
+                        </div>
+                        <div class="song-info">
+                            <h3 class="song-title">E85</h3>
+                            <p class="song-artist">Don Toliver</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="trending-section">
+                <h2 class="trending-title">Popular Artists</h2>
+                <div class="songs-container">
+                    <div class="song-banner">
+                        <div class="song-image-container artist-circle">
+                            <img src="/Assets/drakee.png" alt="artist" class="song-image">
+                            <div class="play-overlay">
+                                <img src="/Assets/play.svg" alt="play" class="play-icon">
+                            </div>
+                        </div>
+                        <div class="song-info">
+                            <h3 class="song-title">Drake</h3>
+                            <p class="song-artist">Artist</p>
+                        </div>
+                    </div>
+                    <div class="song-banner">
+                        <div class="song-image-container artist-circle">
+                            <img src="/Assets/weekend.jpg" alt="artist" class="song-image">
+                            <div class="play-overlay">
+                                <img src="/Assets/play.svg" alt="play" class="play-icon">
+                            </div>
+                        </div>
+                        <div class="song-info">
+                            <h3 class="song-title">The Weeknd</h3>
+                            <p class="song-artist">Artist</p>
+                        </div>
+                    </div>
+                    <div class="song-banner">
+                        <div class="song-image-container artist-circle">
+                            <img src="/Assets/taylorswift.png" alt="artist" class="song-image">
+                            <div class="play-overlay">
+                                <img src="/Assets/play.svg" alt="play" class="play-icon">
+                            </div>
+                        </div>
+                        <div class="song-info">
+                            <h3 class="song-title">Taylor Swift</h3>
+                            <p class="song-artist">Artist</p>
+                        </div>
+                    </div>
+                    <div class="song-banner">
+                        <div class="song-image-container artist-circle">
+                            <img src="/Assets/edsheeran.png" alt="artist" class="song-image">
+                            <div class="play-overlay">
+                                <img src="/Assets/play.svg" alt="play" class="play-icon">
+                            </div>
+                        </div>
+                        <div class="song-info">
+                            <h3 class="song-title">Ed Sheeran</h3>
+                            <p class="song-artist">Artist</p>
+                        </div>
+                    </div>
+                    <div class="song-banner">
+                        <div class="song-image-container artist-circle">
+                            <img src="/Assets/ariana.png" alt="artist" class="song-image">
+                            <div class="play-overlay">
+                                <img src="/Assets/play.svg" alt="play" class="play-icon">
+                            </div>
+                        </div>
+                        <div class="song-info">
+                            <h3 class="song-title">Ariana Grande</h3>
+                            <p class="song-artist">Artist</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="trending-section">
+                <h2 class="trending-title">Popular Albums</h2>
+                <div class="songs-container">
+                    <div class="song-banner">
+                        <div class="song-image-container">
+                            <img src="/Assets/album_cover.jpg" alt="album" class="song-image">
+                            <div class="play-overlay">
+                                <img src="/Assets/play.svg" alt="play" class="play-icon">
+                            </div>
+                        </div>
+                        <div class="song-info">
+                            <h3 class="song-title">After Hours</h3>
+                            <p class="song-artist">The Weeknd</p>
+                        </div>
+                    </div>
+                    <div class="song-banner">
+                        <div class="song-image-container">
+                            <img src="/Assets/album_cover.jpg" alt="album" class="song-image">
+                            <div class="play-overlay">
+                                <img src="/Assets/play.svg" alt="play" class="play-icon">
+                            </div>
+                        </div>
+                        <div class="song-info">
+                            <h3 class="song-title">Midnights</h3>
+                            <p class="song-artist">Taylor Swift</p>
+                        </div>
+                    </div>
+                    <div class="song-banner">
+                        <div class="song-image-container">
+                            <img src="/Assets/album_cover.jpg" alt="album" class="song-image">
+                            <div class="play-overlay">
+                                <img src="/Assets/play.svg" alt="play" class="play-icon">
+                            </div>
+                        </div>
+                        <div class="song-info">
+                            <h3 class="song-title">Future Nostalgia</h3>
+                            <p class="song-artist">Dua Lipa</p>
+                        </div>
+                    </div>
+                    <div class="song-banner">
+                        <div class="song-image-container">
+                            <img src="/Assets/album_cover.jpg" alt="album" class="song-image">
+                            <div class="play-overlay">
+                                <img src="/Assets/play.svg" alt="play" class="play-icon">
+                            </div>
+                        </div>
+                        <div class="song-info">
+                            <h3 class="song-title">Harry's House</h3>
+                            <p class="song-artist">Harry Styles</p>
+                        </div>
+                    </div>
+                    <div class="song-banner">
+                        <div class="song-image-container">
+                            <img src="/Assets/album_cover.jpg" alt="album" class="song-image">
+                            <div class="play-overlay">
+                                <img src="/Assets/play.svg" alt="play" class="play-icon">
+                            </div>
+                        </div>
+                        <div class="song-info">
+                            <h3 class="song-title">Certified Lover Boy</h3>
+                            <p class="song-artist">Drake</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="trending-section">
+                <h2 class="trending-title">Popular Singles</h2>
+                <div class="songs-container">
+                    <div class="song-banner">
+                        <div class="song-image-container">
+                            <img src="/Assets/album_cover.jpg" alt="single" class="song-image">
+                            <div class="play-overlay">
+                                <img src="/Assets/play.svg" alt="play" class="play-icon">
+                            </div>
+                        </div>
+                        <div class="song-info">
+                            <h3 class="song-title">Flowers</h3>
+                            <p class="song-artist">Miley Cyrus</p>
+                        </div>
+                    </div>
+                    <div class="song-banner">
+                        <div class="song-image-container">
+                            <img src="/Assets/album_cover.jpg" alt="single" class="song-image">
+                            <div class="play-overlay">
+                                <img src="/Assets/play.svg" alt="play" class="play-icon">
+                            </div>
+                        </div>
+                        <div class="song-info">
+                            <h3 class="song-title">Unholy</h3>
+                            <p class="song-artist">Sam Smith, Kim Petras</p>
+                        </div>
+                    </div>
+                    <div class="song-banner">
+                        <div class="song-image-container">
+                            <img src="/Assets/album_cover.jpg" alt="single" class="song-image">
+                            <div class="play-overlay">
+                                <img src="/Assets/play.svg" alt="play" class="play-icon">
+                            </div>
+                        </div>
+                        <div class="song-info">
+                            <h3 class="song-title">Calm Down</h3>
+                            <p class="song-artist">Rema, Selena Gomez</p>
+                        </div>
+                    </div>
+                    <div class="song-banner">
+                        <div class="song-image-container">
+                            <img src="/Assets/album_cover.jpg" alt="single" class="song-image">
+                            <div class="play-overlay">
+                                <img src="/Assets/play.svg" alt="play" class="play-icon">
+                            </div>
+                        </div>
+                        <div class="song-info">
+                            <h3 class="song-title">Vampire</h3>
+                            <p class="song-artist">Olivia Rodrigo</p>
+                        </div>
+                    </div>
+                    <div class="song-banner">
+                        <div class="song-image-container">
+                            <img src="/Assets/album_cover.jpg" alt="single" class="song-image">
+                            <div class="play-overlay">
+                                <img src="/Assets/play.svg" alt="play" class="play-icon">
+                            </div>
+                        </div>
+                        <div class="song-info">
+                            <h3 class="song-title">Paint The Town Red</h3>
+                            <p class="song-artist">Doja Cat</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="trending-section">
+                <h2 class="trending-title">Popular Radio</h2>
+                <div class="songs-container">
+                    <div class="song-banner">
+                        <div class="song-image-container">
+                            <img src="/Assets/album_cover.jpg" alt="radio" class="song-image">
+                            <div class="play-overlay">
+                                <img src="/Assets/play.svg" alt="play" class="play-icon">
+                            </div>
+                        </div>
+                        <div class="song-info">
+                            <h3 class="song-title">Today's Top Hits</h3>
+                            <p class="song-artist">Radio</p>
+                        </div>
+                    </div>
+                    <div class="song-banner">
+                        <div class="song-image-container">
+                            <img src="/Assets/album_cover.jpg" alt="radio" class="song-image">
+                            <div class="play-overlay">
+                                <img src="/Assets/play.svg" alt="play" class="play-icon">
+                            </div>
+                        </div>
+                        <div class="song-info">
+                            <h3 class="song-title">RapCaviar</h3>
+                            <p class="song-artist">Radio</p>
+                        </div>
+                    </div>
+                    <div class="song-banner">
+                        <div class="song-image-container">
+                            <img src="/Assets/album_cover.jpg" alt="radio" class="song-image">
+                            <div class="play-overlay">
+                                <img src="/Assets/play.svg" alt="play" class="play-icon">
+                            </div>
+                        </div>
+                        <div class="song-info">
+                            <h3 class="song-title">Hot Country</h3>
+                            <p class="song-artist">Radio</p>
+                        </div>
+                    </div>
+                    <div class="song-banner">
+                        <div class="song-image-container">
+                            <img src="/Assets/album_cover.jpg" alt="radio" class="song-image">
+                            <div class="play-overlay">
+                                <img src="/Assets/play.svg" alt="play" class="play-icon">
+                            </div>
+                        </div>
+                        <div class="song-info">
+                            <h3 class="song-title">Viva Latino</h3>
+                            <p class="song-artist">Radio</p>
+                        </div>
+                    </div>
+                    <div class="song-banner">
+                        <div class="song-image-container">
+                            <img src="/Assets/album_cover.jpg" alt="radio" class="song-image">
+                            <div class="play-overlay">
+                                <img src="/Assets/play.svg" alt="play" class="play-icon">
+                            </div>
+                        </div>
+                        <div class="song-info">
+                            <h3 class="song-title">Rock Classics</h3>
+                            <p class="song-artist">Radio</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="trending-section">
+                <h2 class="trending-title">Featured Charts</h2>
+                <div class="songs-container">
+                    <div class="song-banner">
+                        <div class="song-image-container">
+                            <img src="/Assets/album_cover.jpg" alt="chart" class="song-image">
+                            <div class="play-overlay">
+                                <img src="/Assets/play.svg" alt="play" class="play-icon">
+                            </div>
+                        </div>
+                        <div class="song-info">
+                            <h3 class="song-title">Top 50 - Global</h3>
+                            <p class="song-artist">Chart</p>
+                        </div>
+                    </div>
+                    <div class="song-banner">
+                        <div class="song-image-container">
+                            <img src="/Assets/album_cover.jpg" alt="chart" class="song-image">
+                            <div class="play-overlay">
+                                <img src="/Assets/play.svg" alt="play" class="play-icon">
+                            </div>
+                        </div>
+                        <div class="song-info">
+                            <h3 class="song-title">Top 50 - USA</h3>
+                            <p class="song-artist">Chart</p>
+                        </div>
+                    </div>
+                    <div class="song-banner">
+                        <div class="song-image-container">
+                            <img src="/Assets/album_cover.jpg" alt="chart" class="song-image">
+                            <div class="play-overlay">
+                                <img src="/Assets/play.svg" alt="play" class="play-icon">
+                            </div>
+                        </div>
+                        <div class="song-info">
+                            <h3 class="song-title">Viral 50 - Global</h3>
+                            <p class="song-artist">Chart</p>
+                        </div>
+                    </div>
+                    <div class="song-banner">
+                        <div class="song-image-container">
+                            <img src="/Assets/album_cover.jpg" alt="chart" class="song-image">
+                            <div class="play-overlay">
+                                <img src="/Assets/play.svg" alt="play" class="play-icon">
+                            </div>
+                        </div>
+                        <div class="song-info">
+                            <h3 class="song-title">New Music Friday</h3>
+                            <p class="song-artist">Chart</p>
+                        </div>
+                    </div>
+                    <div class="song-banner">
+                        <div class="song-image-container">
+                            <img src="/Assets/album_cover.jpg" alt="chart" class="song-image">
+                            <div class="play-overlay">
+                                <img src="/Assets/play.svg" alt="play" class="play-icon">
+                            </div>
+                        </div>
+                        <div class="song-info">
+                            <h3 class="song-title">Billboard Hot 100</h3>
+                            <p class="song-artist">Chart</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    <footer class="bg-black text-white">
+        <div class="player-container">
+            <div class="player-info">
+                <img id="player-album-art" src="/Assets/album_cover.jpg" alt="album" class="player-album-art">
+                <div class="player-details">
+                    <h4 id="player-song-title">Marvin's Room</h4>
+                    <p id="player-artist">Drake</p>
+                </div>
+            </div>
+            
+            <div class="player-controls">
+                <div class="progress-section">
+                    <span id="current-time">0:00</span>
+                    <input type="range" id="progress-bar" class="progress-bar" min="0" max="100" value="0">
+                    <span id="duration">0:00</span>
+                </div>
+                <div class="control-buttons">
+                    <button id="backward-btn" class="control-btn">
+                        <img src="/Assets/playbackward.svg" alt="backward" class="invert">
+                    </button>
+                    <button id="play-btn" class="control-btn play-btn-main">
+                        <img src="/Assets/play.svg" alt="play" class="invert">
+                    </button>
+                    <button id="pause-btn" class="control-btn pause-btn" style="display: none;">
+                        <img src="/Assets/pause.svg" alt="pause" class="invert">
+                    </button>
+                    <button id="forward-btn" class="control-btn">
+                        <img src="/Assets/playforward.svg" alt="forward" class="invert">
+                    </button>
+                </div>
+            </div>
+            
+            <div class="player-volume">
+                <img src="/Assets/cart.svg" alt="volume" class="volume-icon invert">
+                <input type="range" id="volume-control" class="volume-slider" min="0" max="100" value="70">
+            </div>
+        </div>
+    </footer>
+    <audio id="audio-player"></audio>
+    <script src="script.js"></script>
+</body>
+
+</html>
